@@ -1,0 +1,26 @@
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+.box{
+margin-top:100px;
+}
+
+textarea{
+width:400px;
+height:150px;
+padding:10px;
+font-size:18px;
+}
+
+button{
+padding:10px 20px;
+font-size:18px;
+background:red;
+color:white;
+border:none;
+cursor:pointer;
+}
